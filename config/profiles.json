@@ -1,0 +1,29 @@
+{
+  "profiles": [
+    {
+      "name": "bluearchive",
+      "launcherPath": "C:\\YostarGames\\BlueArchive_JP_Gamelauncher\\BlueArchive_JP_Gamelauncher.exe",
+      "gamePath": "C:\\YostarGames\\BlueArchive_JP\\BlueArchive.exe",
+      "closePaths": [
+        "C:\\YostarGames\\BlueArchive_JP_Gamelauncher\\BlueArchive_JP_Gamelauncher.exe"
+      ]
+    },
+    {
+      "name": "arknights",
+      "launcherPath": "C:\\YostarGames\\Arknights_JP_Gamelauncher\\Arknights_JP_Gamelauncher.exe",
+      "gamePath": "C:\\YostarGames\\Arknights_JP\\Arknights.exe",
+      "closePaths": [
+        "C:\\YostarGames\\Arknights_JP_Gamelauncher\\Arknights_JP_Gamelauncher.exe"
+      ]
+    },
+    {
+      "name": "endfield",
+      "launcherPath": "C:\\Program Files\\GRYPHLINK\\Launcher.exe",
+      "gamePath": "C:\\Program Files\\GRYPHLINK\\games\\EndField Game\\Endfield.exe",
+      "closePaths": [
+        "C:\\Program Files\\GRYPHLINK\\Launcher.exe",
+        "C:\\Program Files\\GRYPHLINK\\1.5.0\\Games.exe"
+      ]
+    }
+  ]
+}
